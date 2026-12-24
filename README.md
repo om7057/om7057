@@ -88,7 +88,7 @@
 <table align="center">
   <tr>
     <td align="center" width="35%">
-      <img src="https://raw.githubusercontent.com/om7057/om7057/main/language-breakdown.svg?v=8" width="300" alt="Languages by contribution: Go 61.7%, Java 20.2%, C++ 11.7%, Other 4.3%, TypeScript 2.1%" />
+      <img src="https://raw.githubusercontent.com/om7057/om7057/main/language-breakdown.svg?v=9" width="300" alt="Languages by contribution: Go 62.9%, Java 19.6%, C++ 11.3%, Other 4.1%, TypeScript 2.1%" />
     </td>
     <td align="center" width="65%">
       <img src="https://raw.githubusercontent.com/om7057/om7057/main/profile-3d-contrib/profile-night-green.svg" width="520" alt="3D contribution graph" />
